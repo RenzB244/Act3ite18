@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2 class="logo">MyPortfolio</h2>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+
+  <section id="home" class="section">
+    <div class="card">
+      <h1>Welcome!</h1>
+      <p>Explore my portfolio and learn more about me.</p>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="card">
+      <h1>About Me</h1>
+      <p id="about-text" contenteditable="false">
+        Hi! I'm [Your Name], a passionate web developer who loves creating modern, user-friendly websites.
+      </p>
+      <button id="edit-btn">Edit</button>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="card">
+      <h1>Contact</h1>
+      <p>Email: youremail@example.com</p>
+      <p>GitHub: github.com/yourusername</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
